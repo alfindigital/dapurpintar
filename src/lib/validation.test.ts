@@ -236,7 +236,7 @@ describe('isValidDisplaySettings', () => {
     const valid = {
       fontSize: 'normal',
       highContrast: false,
-      colorTheme: 'green',
+      colorTheme: 'orange',
       profile: 'default',
     };
     expect(isValidDisplaySettings(valid)).toBe(true);
@@ -246,7 +246,7 @@ describe('isValidDisplaySettings', () => {
     const invalid = {
       fontSize: 'extra-large',
       highContrast: false,
-      colorTheme: 'green',
+      colorTheme: 'orange',
       profile: 'default',
     };
     expect(isValidDisplaySettings(invalid)).toBe(false);
@@ -266,7 +266,7 @@ describe('isValidDisplaySettings', () => {
     const invalid = {
       fontSize: 'normal',
       highContrast: false,
-      colorTheme: 'green',
+      colorTheme: 'orange',
       profile: 'invalid-profile',
     };
     expect(isValidDisplaySettings(invalid)).toBe(false);
